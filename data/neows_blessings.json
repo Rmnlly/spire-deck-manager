@@ -1,0 +1,17 @@
+[
+  { "id": "CARD_CHOICE", "name": "Choose a card", "description": "Add 1 of 3 cards to your deck." },
+  { "id": "RANDOM_RARE_CARD", "name": "Obtain a random rare card", "description": "Add a random rare card to your deck." },
+  { "id": "REMOVE_CARD", "name": "Remove a card", "description": "Remove a card from your deck." },
+  { "id": "TRANSFORM_CARD", "name": "Transform a card", "description": "Transform a card in your deck." },
+  { "id": "UPGRADE_CARD", "name": "Upgrade a card", "description": "Upgrade a card in your deck." },
+  { "id": "MAX_HP", "name": "Max HP +8", "description": "Increase your Max HP." },
+  { "id": "HUNDRED_GOLD", "name": "Obtain 100 gold", "description": "Gain 100 gold." },
+  { "id": "COMMON_RELIC", "name": "Obtain a random common relic", "description": "Gain a random common relic." },
+  { "id": "ONE_HP_ENEMIES", "name": "Neow's Lament", "description": "Enemies in the next 3 combats have 1 HP." },
+  { "id": "BOSS_SWAP", "name": "Swap starter relic for a boss relic", "description": "Lose your starting relic; gain a random boss relic." },
+  { "id": "DMG_FOR_GOLD", "name": "Take damage, gain 250 gold", "description": "Lose HP; gain 250 gold." },
+  { "id": "MAXHP_FOR_RARE_RELIC", "name": "Lose Max HP, gain a rare relic", "description": "Reduce Max HP; gain a random rare relic." },
+  { "id": "CURSE_FOR_RELIC", "name": "Gain a curse, obtain a relic", "description": "Add a curse to your deck; gain a relic." },
+  { "id": "LOSE_GOLD_FOR_RELIC", "name": "Lose all gold, gain a rare relic", "description": "Lose your gold; gain a random rare relic." },
+  { "id": "NONE", "name": "(none / skip)", "description": "No blessing recorded." }
+]
